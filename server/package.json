@@ -1,0 +1,18 @@
+{
+  "name": "localclarity-i18n-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LocalClarity i18n CMS backend — Express + SQLite",
+  "engines": {
+    "node": ">=12.13.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "reset-db": "node -e \"require('fs').existsSync('./localclarity.db') && require('fs').unlinkSync('./localclarity.db'); ['-wal','-shm'].forEach(function(s){var f='./localclarity.db'+s; require('fs').existsSync(f)&&require('fs').unlinkSync(f);}); console.log('db reset');\""
+  },
+  "dependencies": {
+    "better-sqlite3": "^7.6.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}

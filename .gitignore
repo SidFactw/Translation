@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+
+# SQLite database (generated on first run; do not commit)
+*.db
+*.db-wal
+*.db-shm
+
+# CRA production build
+client/build/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# env / secrets
+.env
+.env.local
+.env.*.local
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
